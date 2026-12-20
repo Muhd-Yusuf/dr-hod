@@ -149,7 +149,7 @@ export default async function BlogArticle({
                     רוצים לקבוע תור או להתייעץ?
                   </h2>
                   <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">
-                    מרפאת {clinic.name}, {clinic.address}. שעות: {clinic.hoursShort}.
+                    מרפאת {clinic.name}, {clinic.address}. שעות: <span className="whitespace-nowrap">{clinic.hoursShort}</span>
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-3">
