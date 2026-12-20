@@ -40,7 +40,7 @@ export function Header() {
         className={cn(
           "transition-all duration-300",
           // always solid, like the rest of the site: no text shows through before the scripts load
-          "glass-strong bg-white/95!",
+          "glass-strong bg-white!",
         )}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">

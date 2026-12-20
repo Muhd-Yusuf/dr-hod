@@ -81,12 +81,12 @@ export default async function BlogArticle({
             <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/images/clinic-room-hero.webp"
+                src="/images/clinic-room-chair.webp"
                 alt="חדר הטיפולים במרפאה של ד״ר יורם הוד ביהוד"
-                width={1080}
+                width={898}
                 height={1200}
                 fetchPriority="high"
-                className="absolute inset-0 h-full w-full object-cover object-[50%_22%]"
+                className="absolute inset-0 h-full w-full object-cover object-[50%_22%] md:object-[50%_72%]"
               />
               <div className="absolute inset-0 bg-gradient-to-br from-brand-600/60 to-brand-900/65" />
             </>
