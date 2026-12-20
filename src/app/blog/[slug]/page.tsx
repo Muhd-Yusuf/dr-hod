@@ -77,7 +77,19 @@ export default async function BlogArticle({
               className="absolute inset-0 h-full w-full object-cover"
             />
           ) : (
-            <div className="absolute inset-0 bg-gradient-to-br from-brand-600 to-brand-900" />
+            // no drawn photo for this article: the clinic's own treatment room under the brand blue
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/clinic-room-hero.webp"
+                alt="חדר הטיפולים במרפאה של ד״ר יורם הוד ביהוד"
+                width={1080}
+                height={1200}
+                fetchPriority="high"
+                className="absolute inset-0 h-full w-full object-cover object-[50%_22%]"
+              />
+              <div className="absolute inset-0 bg-gradient-to-br from-brand-600/60 to-brand-900/65" />
+            </>
           )}
           <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/40 to-transparent" />
           <div className="absolute inset-0 flex items-end">
