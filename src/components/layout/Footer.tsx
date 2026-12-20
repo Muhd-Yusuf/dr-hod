@@ -53,8 +53,21 @@ export function Footer() {
               </a>
             </li>
             <li className="flex items-center gap-2">
-              <Clock className="size-4 text-brand-500" />
+              <Clock className="size-4 shrink-0 text-brand-500" />
               {clinic.hours}
+            </li>
+            <li className="flex items-start gap-2 font-medium text-ink">
+              <Clock className="mt-0.5 size-4 shrink-0 text-accent-600" />
+              <span>
+                {clinic.weekend}: {clinic.weekendCare},{" "}
+                <a
+                  href={`tel:${clinic.tel}`}
+                  dir="ltr"
+                  className="whitespace-nowrap underline underline-offset-4 hover:text-brand-600"
+                >
+                  {clinic.phone}
+                </a>
+              </span>
             </li>
           </ul>
         </div>

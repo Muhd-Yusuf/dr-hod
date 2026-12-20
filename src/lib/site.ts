@@ -13,6 +13,9 @@ export const clinic = {
   tel: "+972545594444",
   hours: "ראשון–חמישי: 09:00–13:00, 17:00–20:00",
   hoursShort: "א׳–ה׳ 09:00–13:00 · 17:00–20:00",
+  // Client request: weekends and holidays, Friday and Saturday included, first aid by phone coordination.
+  weekend: "שישי, שבת וחגים",
+  weekendCare: "עזרה ראשונה וטיפולי חירום, בתיאום טלפוני",
   mapsQuery: "רחוב הורדים 34, יהוד",
 } as const;
 

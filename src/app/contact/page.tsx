@@ -97,6 +97,9 @@ export default function ContactPage() {
                     <div>
                       <p className="text-sm font-medium text-ink-faint">שעות פעילות</p>
                       <p className="mt-0.5 text-lg text-ink">{clinic.hours}</p>
+                      <p className="mt-1 text-base text-ink">
+                        {clinic.weekend}: {clinic.weekendCare}
+                      </p>
                     </div>
                   </li>
                 </ul>

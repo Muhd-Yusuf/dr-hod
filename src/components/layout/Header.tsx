@@ -47,7 +47,7 @@ export function Header() {
       <div
         className={cn(
           "transition-all duration-300",
-          scrolled ? "glass-strong" : "bg-transparent",
+          scrolled ? "glass-strong bg-white/95!" : "bg-transparent",
         )}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">

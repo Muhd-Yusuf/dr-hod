@@ -65,6 +65,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col bg-bg text-ink">
         <SmoothScroll>{children}</SmoothScroll>
+        <script data-site-track="2" src="/_pulse.js" defer></script>
       </body>
     </html>
   );

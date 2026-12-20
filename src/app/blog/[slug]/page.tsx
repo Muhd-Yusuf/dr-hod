@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Clock } from "lucide-react";
 import { notFound } from "next/navigation";
 
 import { Header } from "@/components/layout/Header";
@@ -154,6 +155,28 @@ export default async function BlogArticle({
                     צרו קשר
                   </MagneticButton>
                 </div>
+                <a
+                  href={`tel:${clinic.tel}`}
+                  className="weekend-strip group relative flex w-full items-center gap-4 overflow-hidden rounded-2xl p-4 text-ink sm:p-5"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="weekend-orb grid size-12 shrink-0 place-items-center rounded-full"
+                  >
+                    <Clock className="size-6 text-white" />
+                  </span>
+                  <span className="min-w-0 flex-1">
+                    <b className="block text-display text-lg leading-snug">
+                      כואב בשישי, בשבת או בחג?
+                    </b>
+                    <span className="mt-0.5 block text-sm leading-relaxed text-ink-soft">
+                      {clinic.weekendCare},{" "}
+                      <bdi dir="ltr" className="whitespace-nowrap font-bold text-ink">
+                        {clinic.phone}
+                      </bdi>
+                    </span>
+                  </span>
+                </a>
               </div>
             </Reveal>
 
