@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { Clock, MapPin, Phone, Menu, X, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
@@ -8,15 +8,7 @@ import { clinic, nav, services } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 export function Header() {
-  const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 16);
-    onScroll();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
 
   return (
     <header className="sticky top-0 z-50">
@@ -47,7 +39,8 @@ export function Header() {
       <div
         className={cn(
           "transition-all duration-300",
-          scrolled ? "glass-strong bg-white/95!" : "bg-transparent",
+          // always solid, like the rest of the site: no text shows through before the scripts load
+          "glass-strong bg-white/95!",
         )}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">

@@ -130,8 +130,7 @@ export default async function BlogArticle({
               </section>
             )}
 
-            {/* CTA */}
-            <Reveal direction="up">
+            {/* CTA: always visible, never behind the fade-in, so the emergency number shows before the scripts load */}
               <div className="mt-14 flex flex-wrap items-center gap-4 rounded-glass glass-strong p-8">
                 <div className="flex-1">
                   <h2 className="text-display text-xl text-ink">
@@ -178,7 +177,6 @@ export default async function BlogArticle({
                   </span>
                 </a>
               </div>
-            </Reveal>
 
             <div className="mt-10">
               <Link
