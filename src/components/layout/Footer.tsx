@@ -94,6 +94,35 @@ export function Footer() {
             </Link>
           </div>
         </div>
+        <div
+          data-site-credit="1"
+          className="mx-auto flex max-w-7xl flex-wrap justify-center gap-x-10 px-6 pb-5 text-[13px] text-ink-soft"
+        >
+          <span className="inline-flex items-center gap-1 whitespace-nowrap">
+            נבנה ועוצב על ידי{" "}
+            <a
+              href="https://www.bles-software.com/he/"
+              hrefLang="he"
+              target="_blank"
+              rel="noopener nofollow"
+              className="inline-flex min-h-8 items-center font-semibold underline underline-offset-4 hover:text-brand-600"
+            >
+              <bdi lang="en">Bles Software</bdi>
+            </a>
+          </span>
+          <span className="inline-flex items-center gap-1 whitespace-nowrap">
+            מקודם אורגנית על ידי{" "}
+            <a
+              href="https://autoposter.biz/"
+              hrefLang="he"
+              target="_blank"
+              rel="noopener nofollow"
+              className="inline-flex min-h-8 items-center font-semibold underline underline-offset-4 hover:text-brand-600"
+            >
+              <bdi lang="en">AutoPoster</bdi>
+            </a>
+          </span>
+        </div>
       </div>
     </footer>
   );
