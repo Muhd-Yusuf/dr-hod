@@ -33,8 +33,7 @@ LOG="$REPO/logs/seo-engine-$(date +%F).log"
   else
     echo "change detected → regenerate + build + restart"
     node scripts/gen-posts.mjs >/dev/null
-    npm run build >/dev/null 2>&1 || { echo "build failed"; exit 1; }
-    pm2 restart dr-hod >/dev/null
+    bash scripts/swap-build.sh || { echo "build failed, the live site was not changed"; exit 1; }
 
     # The page is now live on the origin — tell the engine it is published so the
     # keyword is marked covered and future articles can link to it and won't dup.

@@ -91,7 +91,7 @@ export function ContactForm() {
           />
           <span>
             קראתי ואני מאשר/ת את{" "}
-            <a href="/privacy" className="font-medium text-brand-600 underline underline-offset-2 hover:text-brand-700">
+            <a href="/מדיניות-פרטיות-דר-יורם-הוד-רופא-שיני/" className="font-medium text-brand-600 underline underline-offset-2 hover:text-brand-700">
               מדיניות הפרטיות
             </a>
           </span>

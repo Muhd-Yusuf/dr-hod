@@ -86,10 +86,10 @@ export function Footer() {
             © {new Date().getFullYear()} ד״ר יורם הוד · כל הזכויות שמורות
           </span>
           <div className="flex gap-4">
-            <Link href="/privacy" className="hover:text-brand-600">
+            <Link href="/מדיניות-פרטיות-דר-יורם-הוד-רופא-שיני/" className="hover:text-brand-600">
               מדיניות פרטיות
             </Link>
-            <Link href="/terms" className="hover:text-brand-600">
+            <Link href="/תנאי-שימוש-דר-יורם-הוד/" className="hover:text-brand-600">
               תנאי שימוש
             </Link>
           </div>

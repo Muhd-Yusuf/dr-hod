@@ -227,7 +227,7 @@ export default function AboutPage() {
               </p>
               <div className="mt-7">
                 <MagneticButton
-                  href="/contact"
+                  href="/contact/"
                   className="bg-accent-500 text-white shadow-xl shadow-accent-500/30"
                 >
                   קבעו תור

@@ -33,7 +33,7 @@ export function CtaBanner() {
 
             <div className="mt-9 flex flex-wrap items-center justify-center gap-3">
               <MagneticButton
-                href="/contact"
+                href="/contact/"
                 className="bg-white text-brand-700 shadow-xl shadow-brand-950/30"
               >
                 <CalendarClock className="size-5" />

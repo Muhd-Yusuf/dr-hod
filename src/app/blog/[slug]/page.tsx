@@ -160,7 +160,7 @@ export default async function BlogArticle({
                     {clinic.phone}
                   </MagneticButton>
                   <MagneticButton
-                    href="/contact"
+                    href="/contact/"
                     className="rounded-full glass px-7 py-3.5 text-sm font-semibold text-brand-700"
                   >
                     צרו קשר

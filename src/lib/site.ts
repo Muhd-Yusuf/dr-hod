@@ -26,7 +26,7 @@ export const nav = [
   { label: "המלצות מטופלים", href: "/recommendations" },
   { label: "מאמרים", href: "/מאמרים-נוספים/" },
   { label: "אודות", href: "/about" },
-  { label: "צור קשר", href: "/contact" },
+  { label: "צור קשר", href: "/contact/" },
 ] as const;
 
 /**

@@ -9,6 +9,8 @@ const repo = "dr-hod";
 // that exactly so the existing SEO/permalinks carry over 1:1.
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  // scripts/swap-build.sh builds aside and swaps: a build over the running site answers visitors and Google with 500s.
+  distDir: process.env.NEXT_DIST || ".next",
   ...(isPages
     ? {
         output: "export",

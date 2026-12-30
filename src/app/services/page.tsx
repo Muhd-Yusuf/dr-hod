@@ -118,7 +118,7 @@ export default function ServicesPage() {
                   חייגו {clinic.phone}
                 </MagneticButton>
                 <MagneticButton
-                  href="/contact"
+                  href="/contact/"
                   className="glass-strong border border-line text-ink"
                 >
                   צרו קשר

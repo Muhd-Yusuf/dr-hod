@@ -96,7 +96,7 @@ export function Header() {
 
           <div className="flex items-center gap-2">
             <Link
-              href="/contact"
+              href="/contact/"
               className="hidden rounded-full bg-brand-500 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-500/30 transition-transform hover:scale-[1.03] sm:inline-flex"
             >
               קביעת תור

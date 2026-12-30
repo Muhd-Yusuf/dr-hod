@@ -193,7 +193,7 @@ function PostView({ post }: { post: Post }) {
                   </Link>{" "}
                   במרפאה? עברו לעמוד השירות המלא, או{" "}
                   <Link
-                    href="/contact"
+                    href="/contact/"
                     className="font-semibold text-brand-700 underline decoration-brand-300 underline-offset-4 hover:text-brand-500"
                   >
                     צרו איתנו קשר
@@ -215,7 +215,7 @@ function PostView({ post }: { post: Post }) {
                   </p>
                 </div>
                 <MagneticButton
-                  href="/contact"
+                  href="/contact/"
                   className="rounded-full bg-brand-500 px-7 py-3.5 text-sm font-semibold text-white shadow-xl shadow-brand-500/30"
                 >
                   לקביעת תור

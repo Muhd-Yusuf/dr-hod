@@ -135,7 +135,7 @@ export default function RecommendationsPage() {
                   {clinic.phone}
                 </MagneticButton>
                 <MagneticButton
-                  href="/contact"
+                  href="/contact/"
                   className="glass-strong text-white"
                 >
                   צרו קשר
