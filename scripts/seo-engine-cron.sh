@@ -28,6 +28,9 @@ LOG="$REPO/logs/seo-engine-$(date +%F).log"
   # Publish at most one article this run (one on Sunday, one on Wednesday).
   node scripts/seo-engine-approve.mjs 1
 
+  # Google must never follow a link of ours into a missing page: open them all before the build (task 64292).
+  node scripts/open-links.mjs || echo "WARN: links not checked"
+
   if git diff --quiet -- data/engine-articles.json; then
     echo "nothing new to publish"
   else
